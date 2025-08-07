@@ -186,7 +186,6 @@ public class Main {
       current = scanner.nextInt();
     }
     return current;
-
   }
 
 
